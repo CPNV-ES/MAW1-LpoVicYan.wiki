@@ -1,11 +1,10 @@
-# ExerciseLooper Documentation
 Welcome to the official documentation of our own version of ExerciseLooper for the module MAW
 
 ## Conceptual Data Model
-
+![ExerciseLooper CDM](https://github.com/CPNV-ES/MAW1-LpoVicYan/blob/main/conception/MCD.png)
 
 ## Logical Data Model
-
+![ExerciseLooper LDM](https://github.com/CPNV-ES/MAW1-LpoVicYan/blob/main/conception/MLD.png)
 ## Building the environment
 
 ### Prerequisites
